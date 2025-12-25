@@ -6,7 +6,7 @@ The goal is to understand how different regression models perform on real-world 
 
 ---
 
-## 📊 Models Implemented
+##  Models Implemented
 
 1. **Simple Linear Regression**
    - Predicts medical charges using a single feature: `age`
@@ -21,7 +21,7 @@ The goal is to understand how different regression models perform on real-world 
 
 ---
 
-## 🧠 Dataset Features
+##  Dataset Features
 
 - `age`: Age of the individual  
 - `sex`: Gender  
@@ -33,7 +33,7 @@ The goal is to understand how different regression models perform on real-world 
 
 ---
 
-## ⚙️ Technologies Used
+##  Technologies Used
 
 - Python
 - pandas, numpy
@@ -42,7 +42,7 @@ The goal is to understand how different regression models perform on real-world 
 
 ---
 
-## 🚀 How to Run the Project
+##  How to Run the Project
 
 ### 1. Clone the repository
 ```bash
